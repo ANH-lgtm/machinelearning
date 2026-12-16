@@ -47,12 +47,12 @@ All preprocessing transformations (imputation, scaling, and encoding) were encap
 
 ```text
 .
-├── urbandata.csv              # Raw urban infrastructure dataset (n = 456)
-├── urbandata-clean.csv        # Cleaned dataset reference for comparison
-├── machine-learning.ipynb     # Full Python EDA, leak-free pipeline, Grid Search & evaluation
-├── orange_eda.ows             # Orange Data Mining exploratory workflow
-├── histogram.png              # Distribution & anomaly visualization
-└── README.md                  # Project documentation
+├── urbandata.csv              
+├── urbandata-clean.csv       
+├── machine-learning.ipynb    
+├── orange_eda.ows            
+├── histogram.png             
+└── README.md                 
 ```
 
 ---
@@ -61,13 +61,13 @@ All preprocessing transformations (imputation, scaling, and encoding) were encap
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>
+   git clone https://github.com/ANH-lgtm/machinelearning.git
+   cd machinelearning
    ```
 
 2. **Install dependencies:**
    ```bash
-   pip install numpy pandas scikit-learn matplotlib jupyter
+   pip install numpy pandas scikit-learn jupyter
    ```
 
 3. **Run the notebook:**
